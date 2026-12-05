@@ -3,12 +3,13 @@ module github.com/brohd11/mcp-sh-godot
 go 1.26.4
 
 require (
-	github.com/brohd11/gdsh-pkg v0.2.0
-	github.com/brohd11/godot-gdsh-cli v0.3.1
+	github.com/brohd11/gdsh-pkg v0.4.0
+	github.com/brohd11/godot-gdsh-cli v0.4.0
 	github.com/brohd11/mcp-sh v0.1.6
 )
 
 require (
+	github.com/brohd11/go-gdpackage-spec v0.3.0 // indirect
 	github.com/brohd11/goutil v0.2.1 // indirect
 	github.com/google/jsonschema-go v0.4.3 // indirect
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
@@ -25,5 +26,6 @@ require (
 	golang.org/x/sys v0.47.0 // indirect
 	golang.org/x/term v0.45.0 // indirect
 	golang.org/x/time v0.15.0 // indirect
+	gopkg.in/ini.v1 v1.67.2 // indirect
 	mvdan.cc/sh/v3 v3.14.1 // indirect
 )
