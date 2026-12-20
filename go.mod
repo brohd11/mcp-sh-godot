@@ -1,6 +1,6 @@
 module github.com/brohd11/mcp-sh-godot
 
-go 1.26.4
+go 1.27.5
 
 require (
 	github.com/brohd11/gdsh-pkg v0.4.0
